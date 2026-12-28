@@ -13,3 +13,9 @@ Starting checks for the planned architecture. They have not yet been validated a
 - Confirm the database security group allows the engine port from the application security group.
 - Check the endpoint, port and credentials.
 - Keep the database private while testing; do not open its port to `0.0.0.0/0`.
+
+## CloudFront returns 502 or 504
+
+- Confirm the origin protocol and port match what the server is listening on.
+- For an HTTPS origin, check that the certificate is valid for the origin hostname.
+- Confirm the origin security group allows traffic from CloudFront.
