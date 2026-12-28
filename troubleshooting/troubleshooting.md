@@ -25,3 +25,9 @@ Starting checks for the planned architecture. They have not yet been validated a
 - Review sampled requests or WAF logs to find the matching rule.
 - Switch that rule to Count while investigating, then tune it and restore blocking.
 - A web ACL for CloudFront is managed in `us-east-1`.
+
+## CloudWatch data is missing
+
+- Check the Region, namespace and time range.
+- For agent metrics and logs, confirm the agent is running and the instance role has `CloudWatchAgentServerPolicy`.
+- Check the configured log file paths and the agent log.
