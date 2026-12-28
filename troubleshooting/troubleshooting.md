@@ -19,3 +19,9 @@ Starting checks for the planned architecture. They have not yet been validated a
 - Confirm the origin protocol and port match what the server is listening on.
 - For an HTTPS origin, check that the certificate is valid for the origin hostname.
 - Confirm the origin security group allows traffic from CloudFront.
+
+## WAF blocks legitimate requests
+
+- Review sampled requests or WAF logs to find the matching rule.
+- Switch that rule to Count while investigating, then tune it and restore blocking.
+- A web ACL for CloudFront is managed in `us-east-1`.
